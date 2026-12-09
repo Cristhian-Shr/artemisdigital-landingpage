@@ -1,34 +1,46 @@
-type LogoProps = { className?: string };
+import Image from "next/image";
 
-// Marca simples: o arco de Ártemis com a flecha apontando para cima.
-export default function Logo({ className = "" }: LogoProps) {
+type LogoProps = { className?: string; size?: "sm" | "lg" };
+
+// Logo oficial da Artemis Digital (arquivos em /public, fundo transparente).
+// "sm": símbolo + escrita lado a lado (cabeçalho). "lg": logo completa empilhada (rodapé).
+export default function Logo({ className = "", size = "sm" }: LogoProps) {
+  if (size === "lg") {
+    return (
+      <Image
+        src="/logo-artemis.png"
+        alt="Artemis Digital"
+        width={700}
+        height={494}
+        className={`h-auto w-44 ${className}`}
+      />
+    );
+  }
+
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <svg
-        width="30"
-        height="30"
-        viewBox="0 0 32 32"
-        fill="none"
-        aria-hidden="true"
-      >
-        <defs>
-          <linearGradient id="arco" x1="4" y1="28" x2="28" y2="4">
-            <stop offset="0" stopColor="#7C5CFF" />
-            <stop offset="1" stopColor="#CDBFFF" />
-          </linearGradient>
-        </defs>
-        <path
-          d="M5 27C5 15 13 6 27 5"
-          stroke="url(#arco)"
-          strokeWidth="3"
-          strokeLinecap="round"
-        />
-        <path d="M9 23L25 7" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" />
-        <path d="M19 7H25V13" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
-      <span className="font-display text-lg font-semibold tracking-tight text-white">
-        Artemis <span className="font-normal text-lilas">Digital</span>
-      </span>
+      <Image
+        src="/logo-simbolo.png"
+        alt=""
+        width={240}
+        height={132}
+        priority
+        className="h-7 w-auto"
+      />
+      <Image
+        src="/logo-escrita.png"
+        alt="Artemis Digital"
+        width={520}
+        height={113}
+        priority
+        className="h-7 w-auto"
+      />
     </span>
+  );
+}
+
+export function LogoMark({ className = "h-9 w-auto" }: { className?: string }) {
+  return (
+    <Image src="/logo-simbolo.png" alt="" width={240} height={132} className={className} />
   );
 }

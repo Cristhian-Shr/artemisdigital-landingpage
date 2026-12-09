@@ -25,7 +25,7 @@ export default function ChatDemo() {
       <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-marinho shadow-2xl shadow-black/40">
         {/* Topo estilo WhatsApp */}
         <div className="flex items-center gap-3 border-b border-white/10 bg-marinho-claro px-5 py-4">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-violeta font-display text-sm font-semibold">
+          <span className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-violeta to-azul font-display text-sm font-semibold">
             IA
           </span>
           <div className="leading-tight">
@@ -61,7 +61,7 @@ export default function ChatDemo() {
         <div className="mt-3 flex items-center gap-3">
           <div className="h-2 flex-1 overflow-hidden rounded-full bg-nevoa">
             <div
-              className="preencher h-full rounded-full bg-gradient-to-r from-violeta to-lilas"
+              className="preencher h-full rounded-full bg-gradient-to-r from-violeta to-azul"
               style={
                 {
                   "--nota": "86%",

@@ -35,7 +35,7 @@ export default function Services() {
   return (
     <section id="servicos" className="scroll-mt-10 bg-white py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <h2 className="max-w-2xl font-display text-4xl font-semibold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
+        <h2 className="max-w-2xl font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
           Três frentes trabalhando juntas.
         </h2>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-tinta/70">
@@ -58,7 +58,7 @@ export default function Services() {
                   <li key={item} className="flex gap-3 text-tinta/85">
                     <span
                       aria-hidden="true"
-                      className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-violeta"
+                      className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gradient-to-br from-violeta to-azul"
                     />
                     {item}
                   </li>

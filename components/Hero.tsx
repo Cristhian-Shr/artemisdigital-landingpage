@@ -10,12 +10,15 @@ export default function Hero() {
       {/* Brilho violeta de fundo, discreto */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-violeta/30 blur-[120px]"
+        className="pointer-events-none absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-violeta/30 blur-[120px]" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-40 bottom-0 h-[26rem] w-[26rem] rounded-full bg-azul/20 blur-[120px]"
       />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
-          <h1 className="font-display text-[2.6rem] font-semibold leading-[1.02] tracking-[-0.03em] sm:text-6xl lg:text-[4.4rem]">
+          <h1 className="font-display text-[2.5rem] font-bold leading-[1.02] tracking-[-0.03em] sm:text-6xl lg:text-[4.4rem]">
             Seu anúncio traz conversa.
             <span className="mt-2 block">A Artemis transforma em cliente.</span>
           </h1>
@@ -31,7 +34,7 @@ export default function Hero() {
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-violeta px-7 py-4 text-base font-semibold text-white shadow-[0_10px_30px_-10px_rgba(124,92,255,0.8)] transition-colors hover:bg-violeta-escuro"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-violeta to-azul px-7 py-4 text-base font-semibold text-white shadow-[0_10px_30px_-10px_rgba(139,44,245,0.8)] transition-colors hover:brightness-110"
             >
               <WhatsIcon />
               Conversar no WhatsApp

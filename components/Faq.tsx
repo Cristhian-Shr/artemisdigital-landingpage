@@ -21,7 +21,7 @@ export default function Faq() {
   return (
     <section id="duvidas" className="scroll-mt-10 bg-white py-24 sm:py-28">
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
-        <h2 className="font-display text-4xl font-semibold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
+        <h2 className="font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
           Dúvidas comuns
         </h2>
         <div className="mt-10 divide-y divide-noite/10 border-y border-noite/10">

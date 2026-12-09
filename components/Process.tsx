@@ -28,14 +28,14 @@ export default function Process() {
       className="scroll-mt-10 bg-noite py-24 text-white sm:py-28"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <h2 className="max-w-2xl font-display text-4xl font-semibold leading-[1.05] tracking-[-0.02em] sm:text-5xl">
+        <h2 className="max-w-2xl font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-5xl">
           Como funciona
         </h2>
 
         <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {etapas.map((e, i) => (
             <li key={e.nome} className="relative border-t border-white/15 pt-6">
-              <span className="font-display text-5xl font-semibold text-violeta/80">
+              <span className="font-display text-5xl font-semibold bg-gradient-to-br from-violeta to-azul bg-clip-text text-transparent">
                 {i + 1}
               </span>
               <h3 className="mt-4 font-display text-xl font-semibold">{e.nome}</h3>

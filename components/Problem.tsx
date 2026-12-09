@@ -18,7 +18,7 @@ export default function Problem() {
     <section className="bg-nevoa py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="max-w-3xl">
-          <h2 className="font-display text-4xl font-semibold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
+          <h2 className="font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
             Conversa barata não paga as contas.
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-tinta/75">

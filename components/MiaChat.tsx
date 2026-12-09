@@ -88,7 +88,7 @@ export default function MiaChat() {
         ...m,
         {
           de: "mia",
-          texto: `Não consegui responder agora. Tente de novo em instantes ou chame o Cristhian no WhatsApp ${site.whatsappDisplay}.`,
+          texto: `Não consegui responder agora. Tente de novo em instantes ou use o botão "Conversar no WhatsApp" da página.`,
         },
       ]);
     } finally {
@@ -105,7 +105,7 @@ export default function MiaChat() {
           className="flex h-[32rem] max-h-[calc(100vh-7rem)] w-[calc(100vw-2.5rem)] max-w-sm flex-col overflow-hidden rounded-3xl border border-white/10 bg-noite text-white shadow-2xl shadow-black/40"
         >
           <header className="flex items-center gap-3 border-b border-white/10 bg-marinho px-5 py-4">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-violeta to-lilas font-display text-sm font-semibold text-noite">
+            <span className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-violeta to-azul font-display text-sm font-semibold text-white">
               MIA
             </span>
             <div className="flex-1 leading-tight">
@@ -130,7 +130,7 @@ export default function MiaChat() {
                 key={i}
                 className={`max-w-[85%] whitespace-pre-line rounded-2xl px-3.5 py-2.5 text-[0.92rem] leading-snug ${
                   m.de === "voce"
-                    ? "ml-auto rounded-br-md bg-violeta text-white"
+                    ? "ml-auto rounded-br-md bg-gradient-to-r from-violeta to-azul text-white"
                     : "rounded-bl-md bg-white/10 text-white/90"
                 }`}
               >
@@ -183,7 +183,7 @@ export default function MiaChat() {
         aria-expanded={aberto}
         className="flex items-center gap-3 rounded-full bg-white py-2 pl-2 pr-5 text-noite shadow-xl shadow-noite/30 ring-1 ring-noite/10 transition-transform hover:-translate-y-0.5"
       >
-        <span className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-violeta to-lilas font-display text-xs font-semibold text-noite">
+        <span className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-violeta to-azul font-display text-xs font-semibold text-white">
           MIA
         </span>
         <span className="text-sm font-semibold">

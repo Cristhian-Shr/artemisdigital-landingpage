@@ -25,7 +25,7 @@ export default function Panel() {
     <section id="painel" className="scroll-mt-10 bg-nevoa py-24 sm:py-28">
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2">
         <div>
-          <h2 className="font-display text-4xl font-semibold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
+          <h2 className="font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
             Você acompanha tudo, sem pedir relatório.
           </h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-tinta/70">
@@ -58,7 +58,7 @@ export default function Panel() {
             ].map((k) => (
               <div key={k.rotulo} className="rounded-2xl bg-marinho p-4">
                 <p className="text-xs text-white/55">{k.rotulo}</p>
-                <p className="mt-1 font-display text-2xl font-semibold">{k.valor}</p>
+                <p className="mt-1 font-display text-2xl font-bold">{k.valor}</p>
               </div>
             ))}
           </div>
