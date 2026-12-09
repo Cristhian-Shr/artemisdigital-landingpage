@@ -2,7 +2,7 @@ const etapas = [
   {
     nome: "Diagnóstico",
     texto:
-      "Olhamos suas campanhas, seu WhatsApp e seu site para entender onde o cliente está se perdendo.",
+      "Analisamos o cenário atual da sua empresa para entender as dificuldades e onde o cliente está se perdendo.",
   },
   {
     nome: "Plano",
