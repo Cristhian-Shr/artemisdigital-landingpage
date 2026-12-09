@@ -5,7 +5,7 @@ import { WhatsIcon } from "./Hero";
 const links = [
   { href: "#servicos", label: "Serviços" },
   { href: "#como-funciona", label: "Como funciona" },
-  { href: "#painel", label: "Painel" },
+  { href: "#relatorios", label: "Relatórios" },
   { href: "#duvidas", label: "Dúvidas" },
 ];
 

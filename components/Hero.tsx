@@ -24,7 +24,8 @@ export default function Hero() {
           >
             Tráfego pago que leva gente certa para o seu WhatsApp, site que
             converte e uma IA que responde em segundos, qualifica cada contato e
-            marca o horário. Tudo conectado, com você acompanhando em um painel.
+            marca o horário. Tudo conectado, com relatórios enviados para você
+            acompanhar os resultados.
           </p>
 
           <div

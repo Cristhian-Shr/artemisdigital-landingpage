@@ -1,7 +1,7 @@
 const recursos = [
   {
     titulo: "Campanhas ativas e pausadas",
-    texto: "Veja o que está rodando agora e quanto cada campanha já investiu.",
+    texto: "O que está rodando e quanto cada campanha já investiu.",
   },
   {
     titulo: "Panorama de resultados",
@@ -9,11 +9,11 @@ const recursos = [
   },
   {
     titulo: "Conversas do WhatsApp",
-    texto: "Acompanhe o que a assistente respondeu e quem está pronto para fechar.",
+    texto: "O que a assistente respondeu e quem está pronto para fechar.",
   },
 ];
 
-// Painel ilustrativo, sem dados reais de clientes.
+// Relatório ilustrativo, sem dados reais de clientes.
 const campanhas = [
   { nome: "Avaliação abdômen", status: "Ativa", qualificados: 18 },
   { nome: "Criolipólise verão", status: "Ativa", qualificados: 11 },
@@ -28,15 +28,15 @@ const numeros = [
 
 export default function Panel() {
   return (
-    <section id="painel" className="scroll-mt-24 py-20 sm:py-28">
+    <section id="relatorios" className="scroll-mt-24 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="vidro grid items-center gap-12 rounded-[1.75rem] border border-lilas/15 bg-[radial-gradient(ellipse_50%_60%_at_100%_100%,rgba(47,140,255,0.16),transparent_70%)] px-5 py-8 sm:p-12 lg:grid-cols-2">
           <div>
             <h2 className="text-center font-display text-3xl font-extrabold leading-[1.1] tracking-[-0.02em] sm:text-[2.4rem] lg:text-left">
-              Você acompanha tudo, sem pedir relatório.
+              Você recebe os resultados, sem precisar pedir.
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-center text-lg leading-relaxed text-white/70 lg:mx-0 lg:text-left">
-              Cada cliente da Artemis tem um painel próprio, com as campanhas e as
+              Cada cliente da Artemis recebe relatórios com as campanhas e as
               conversas do WhatsApp lado a lado.
             </p>
             <dl className="mt-8 space-y-5">
@@ -56,11 +56,11 @@ export default function Panel() {
           </div>
 
           <figure
-            aria-label="Ilustração do painel do cliente"
+            aria-label="Ilustração do relatório do cliente"
             className="rounded-[1.25rem] border border-marinho-claro bg-[#110830] p-4 text-white shadow-[0_40px_90px_-40px_rgba(0,0,0,0.8)] sm:p-6"
           >
             <div className="flex items-center justify-between gap-3">
-              <p className="font-display font-bold">Painel do cliente</p>
+              <p className="font-display font-bold">Relatório do cliente</p>
               <p className="rounded-full border border-marinho-claro px-2.5 py-1 text-xs text-white/60">
                 Últimos 7 dias
               </p>
