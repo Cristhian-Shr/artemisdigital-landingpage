@@ -13,7 +13,7 @@ const perguntas = [
   },
   {
     p: "Em quanto tempo vejo resultado?",
-    r: "As primeiras semanas servem para testar públicos e criativos. Os ajustes são semanais e você acompanha tudo pelo painel. Não prometemos números antes de conhecer o seu negócio.",
+    r: "As primeiras semanas servem para testar públicos e criativos. Os ajustes são semanais e você acompanha tudo pelos relatórios que enviamos. Não prometemos números antes de conhecer o seu negócio.",
   },
 ];
 
