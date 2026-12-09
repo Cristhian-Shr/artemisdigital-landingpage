@@ -12,10 +12,15 @@ export default function Hero() {
           <h1
             className="subir font-display text-[2.3rem] font-extrabold leading-[1.06] tracking-[-0.025em] sm:text-6xl lg:text-[3.6rem]"
           >
-            Seu anúncio traz conversa.
-            <span className="mt-2 block bg-gradient-to-r from-[#a660ff] via-azul to-ciano bg-clip-text text-transparent">
-              A Artemis transforma em cliente.
+            Transformamos{" "}
+            <span className="bg-gradient-to-r from-[#a660ff] via-azul to-ciano bg-clip-text text-transparent">
+              cliques
+            </span>{" "}
+            em{" "}
+            <span className="bg-gradient-to-r from-[#a660ff] via-azul to-ciano bg-clip-text text-transparent">
+              clientes
             </span>
+            .
           </h1>
 
           <p
