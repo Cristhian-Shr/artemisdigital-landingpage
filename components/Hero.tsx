@@ -17,19 +17,19 @@ export default function Hero() {
       />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
-        <div>
+        <div className="text-center lg:text-left">
           <h1 className="font-display text-[2.5rem] font-bold leading-[1.02] tracking-[-0.03em] sm:text-6xl lg:text-[4.4rem]">
             Seu anúncio traz conversa.
             <span className="mt-2 block">A Artemis transforma em cliente.</span>
           </h1>
 
-          <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/75">
+          <p className="mx-auto mt-7 max-w-xl text-lg lg:mx-0 leading-relaxed text-white/75">
             Tráfego pago que leva gente certa para o seu WhatsApp, site que
             converte e uma IA que responde em segundos, qualifica cada contato e
             marca o horário. Tudo conectado, com você acompanhando em um painel.
           </p>
 
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <div className="mt-9 flex flex-col items-center gap-3 sm:flex-row sm:justify-center lg:justify-start">
             <a
               href={whatsappLink()}
               target="_blank"

@@ -1,5 +1,6 @@
 import Logo from "./Logo";
 import { whatsappLink } from "@/lib/site";
+import { WhatsIcon } from "./Hero";
 
 const links = [
   { href: "#servicos", label: "Serviços" },
@@ -30,9 +31,11 @@ export default function Header() {
           href={whatsappLink()}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-full border border-white/25 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-white/60"
+          aria-label="Falar no WhatsApp"
+          className="grid h-11 w-11 place-items-center rounded-full border border-white/25 text-white transition-colors hover:border-white/60 md:flex md:h-auto md:w-auto md:px-4 md:py-2"
         >
-          Falar no WhatsApp
+          <WhatsIcon className="h-5 w-5 md:hidden" />
+          <span className="hidden text-sm font-medium md:inline">Falar no WhatsApp</span>
         </a>
       </div>
     </header>

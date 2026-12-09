@@ -24,11 +24,11 @@ export default function Panel() {
   return (
     <section id="painel" className="scroll-mt-10 bg-nevoa py-24 sm:py-28">
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2">
-        <div>
+        <div className="text-center lg:text-left">
           <h2 className="font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
             Você acompanha tudo, sem pedir relatório.
           </h2>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-tinta/70">
+          <p className="mx-auto mt-5 max-w-xl text-lg lg:mx-0 leading-relaxed text-tinta/70">
             Cada cliente da Artemis tem um painel próprio, com as campanhas e as
             conversas do WhatsApp lado a lado.
           </p>

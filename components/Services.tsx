@@ -35,10 +35,10 @@ export default function Services() {
   return (
     <section id="servicos" className="scroll-mt-10 bg-white py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <h2 className="max-w-2xl font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
+        <h2 className="mx-auto max-w-2xl text-center md:mx-0 md:text-left font-display text-4xl font-bold leading-[1.05] tracking-[-0.02em] text-noite sm:text-5xl">
           Três frentes trabalhando juntas.
         </h2>
-        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-tinta/70">
+        <p className="mx-auto mt-5 max-w-2xl text-center text-lg leading-relaxed text-tinta/70 md:mx-0 md:text-left">
           O anúncio atrai, a página convence e a IA atende. Quando as três
           conversam, cada real investido vira mais cliente e menos curioso.
         </p>
@@ -47,7 +47,7 @@ export default function Services() {
           {servicos.map((s) => (
             <article
               key={s.nome}
-              className="grid gap-6 py-10 md:grid-cols-[0.9fr_1.1fr_1fr] md:gap-10"
+              className="grid gap-6 py-10 text-center md:grid-cols-[0.9fr_1.1fr_1fr] md:gap-10 md:text-left"
             >
               <h3 className="font-display text-3xl font-semibold tracking-[-0.02em] text-noite">
                 {s.nome}
@@ -55,7 +55,7 @@ export default function Services() {
               <p className="leading-relaxed text-tinta/75">{s.resumo}</p>
               <ul className="space-y-2.5">
                 {s.itens.map((item) => (
-                  <li key={item} className="flex gap-3 text-tinta/85">
+                  <li key={item} className="flex justify-center gap-3 text-tinta/85 md:justify-start">
                     <span
                       aria-hidden="true"
                       className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gradient-to-br from-violeta to-azul"
