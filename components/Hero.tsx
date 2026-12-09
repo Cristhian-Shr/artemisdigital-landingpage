@@ -5,49 +5,54 @@ export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden bg-noite pb-20 pt-32 text-white sm:pt-36 lg:pb-28"
+      className="grade-fundo relative overflow-hidden pb-20 pt-32 text-white sm:pt-36 lg:pb-28"
     >
-      {/* Brilho violeta de fundo, discreto */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-violeta/30 blur-[120px]" />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-40 bottom-0 h-[26rem] w-[26rem] rounded-full bg-azul/20 blur-[120px]"
-      />
-
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
         <div className="text-center lg:text-left">
-          <h1 className="font-display text-[2.5rem] font-bold leading-[1.02] tracking-[-0.03em] sm:text-6xl lg:text-[4.4rem]">
+          <h1
+            className="subir font-display text-[2.3rem] font-extrabold leading-[1.06] tracking-[-0.025em] sm:text-6xl lg:text-[3.6rem]"
+          >
             Seu anúncio traz conversa.
-            <span className="mt-2 block">A Artemis transforma em cliente.</span>
+            <span className="mt-2 block bg-gradient-to-r from-[#a660ff] via-azul to-ciano bg-clip-text text-transparent">
+              A Artemis transforma em cliente.
+            </span>
           </h1>
 
-          <p className="mx-auto mt-7 max-w-xl text-lg lg:mx-0 leading-relaxed text-white/75">
+          <p
+            className="subir mx-auto mt-7 max-w-xl text-lg leading-relaxed text-white/70 lg:mx-0"
+            style={{ animationDelay: "0.15s" }}
+          >
             Tráfego pago que leva gente certa para o seu WhatsApp, site que
             converte e uma IA que responde em segundos, qualifica cada contato e
             marca o horário. Tudo conectado, com você acompanhando em um painel.
           </p>
 
-          <div className="mt-9 flex flex-col items-center gap-3 sm:flex-row sm:justify-center lg:justify-start">
+          <div
+            className="subir mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start"
+            style={{ animationDelay: "0.3s" }}
+          >
             <a
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-violeta to-azul px-7 py-4 text-base font-semibold text-white shadow-[0_10px_30px_-10px_rgba(139,44,245,0.8)] transition-colors hover:brightness-110"
+              className="botao-luz inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violeta to-azul px-7 py-4 text-base font-semibold text-white"
             >
               <WhatsIcon />
               Conversar no WhatsApp
             </a>
             <a
               href="#como-funciona"
-              className="inline-flex items-center justify-center rounded-full px-6 py-4 text-base font-medium text-white/80 transition-colors hover:text-white"
+              className="inline-flex items-center justify-center rounded-xl border border-white/20 px-6 py-4 text-base font-medium text-white transition-colors hover:border-violeta hover:bg-violeta/10"
             >
               Ver como funciona
             </a>
           </div>
 
-          <p className="mt-6 text-sm text-white/50">
+          <p
+            className="subir vidro mt-9 inline-flex items-center gap-2.5 rounded-full border border-lilas/20 py-2 pl-3 pr-4 text-sm text-lilas"
+            style={{ animationDelay: "0.45s" }}
+          >
+            <span aria-hidden="true" className="pulsar h-2 w-2 rounded-full bg-ciano" />
             Tráfego pago, sites e sistemas, agentes de IA.
           </p>
         </div>

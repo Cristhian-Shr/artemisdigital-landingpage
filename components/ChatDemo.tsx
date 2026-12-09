@@ -1,3 +1,5 @@
+import { LogoMark } from "./Logo";
+
 type Mensagem = { de: "lead" | "ia"; texto: string };
 
 // Conversa ilustrativa: a IA atendendo um lead vindo de anúncio.
@@ -13,66 +15,74 @@ const conversa: Mensagem[] = [
   { de: "lead", texto: "Quero começar ainda este mês." },
 ];
 
+const NOTA = 86;
+
 export default function ChatDemo() {
-  const passo = 0.7; // segundos entre mensagens
-  const atrasoCartao = conversa.length * passo + 0.3;
+  const inicio = 0.6; // segundos até a primeira mensagem
+  const passo = 0.5; // segundos entre mensagens
+  const atrasoCartao = inicio + conversa.length * passo + 0.1;
 
   return (
     <figure
-      className="relative mx-auto w-full max-w-sm"
+      className="subir relative mx-auto w-full max-w-md"
+      style={{ animationDelay: "0.3s" }}
       aria-label="Exemplo de atendimento feito por um agente de IA no WhatsApp"
     >
-      <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-marinho shadow-2xl shadow-black/40">
+      {/* Símbolo da Artemis girando bem apagado ao fundo */}
+      <LogoMark className="girar pointer-events-none absolute -right-14 -top-16 h-auto w-44 opacity-[0.12] sm:w-60" />
+
+      <div className="vidro relative rounded-[1.6rem] border border-lilas/15 p-5 shadow-[0_40px_100px_-40px_rgba(139,44,245,0.6)]">
         {/* Topo estilo WhatsApp */}
-        <div className="flex items-center gap-3 border-b border-white/10 bg-marinho-claro px-5 py-4">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-violeta to-azul font-display text-sm font-semibold">
+        <div className="flex items-center gap-3 border-b border-lilas/10 pb-4">
+          <span className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-violeta to-azul font-display text-sm font-bold">
             IA
           </span>
           <div className="leading-tight">
             <p className="text-sm font-semibold">Clínica do cliente</p>
-            <p className="text-xs text-whats">online agora</p>
+            <p className="mt-0.5 flex items-center gap-1.5 text-xs text-whats">
+              <span aria-hidden="true" className="pulsar h-1.5 w-1.5 rounded-full bg-ciano" />
+              online agora
+            </p>
           </div>
         </div>
 
-        <div className="flex min-h-[22rem] flex-col gap-2.5 px-4 py-5">
+        <div className="flex flex-col gap-2.5 py-5">
           {conversa.map((m, i) => (
             <p
               key={i}
-              className={`surgir max-w-[85%] rounded-2xl px-3.5 py-2.5 text-[0.9rem] leading-snug ${
+              className={`surgir max-w-[82%] px-3.5 py-2.5 text-[0.9rem] leading-snug ${
                 m.de === "lead"
-                  ? "self-end rounded-br-md bg-[#1f6f56] text-white"
-                  : "self-start rounded-bl-md bg-white/10 text-white/90"
+                  ? "self-end rounded-2xl rounded-br-md bg-[#1f6f56] text-white"
+                  : "self-start rounded-2xl rounded-bl-md border border-lilas/15 bg-marinho-claro text-white/90"
               }`}
-              style={{ animationDelay: `${i * passo}s` }}
+              style={{ animationDelay: `${inicio + i * passo}s` }}
             >
               {m.texto}
             </p>
           ))}
         </div>
-      </div>
 
-      {/* O resultado que importa: o lead já classificado */}
-      <figcaption
-        className="surgir absolute -bottom-8 -left-4 w-64 rounded-2xl bg-white p-4 text-tinta shadow-xl sm:-left-10"
-        style={{ animationDelay: `${atrasoCartao}s` }}
-      >
-        <p className="text-sm font-semibold">Lead qualificado</p>
-        <p className="mt-0.5 text-xs text-tinta/60">Avaliação marcada para quinta, 14h</p>
-        <div className="mt-3 flex items-center gap-3">
-          <div className="h-2 flex-1 overflow-hidden rounded-full bg-nevoa">
-            <div
-              className="preencher h-full rounded-full bg-gradient-to-r from-violeta to-azul"
-              style={
-                {
-                  "--nota": "86%",
-                  animationDelay: `${atrasoCartao + 0.2}s`,
-                } as React.CSSProperties
-              }
-            />
+        {/* O resultado que importa: o lead já classificado */}
+        <figcaption
+          className="surgir flex items-center justify-between gap-4 rounded-2xl border border-violeta/50 bg-gradient-to-r from-violeta/20 to-azul/20 px-4 py-3.5"
+          style={{ animationDelay: `${atrasoCartao}s` }}
+        >
+          <div>
+            <p className="text-sm font-semibold">Lead qualificado</p>
+            <p className="mt-0.5 text-xs text-lilas">Avaliação marcada para quinta, 14h</p>
           </div>
-          <span className="font-display text-sm font-semibold">86</span>
-        </div>
-      </figcaption>
+          <div
+            className="grid h-13 w-13 shrink-0 place-items-center rounded-full"
+            style={{
+              background: `conic-gradient(var(--color-ciano) 0 ${NOTA}%, rgb(255 255 255 / 0.1) ${NOTA}% 100%)`,
+            }}
+          >
+            <span className="grid h-10.5 w-10.5 place-items-center rounded-full bg-marinho font-display text-base font-extrabold">
+              {NOTA}
+            </span>
+          </div>
+        </figcaption>
+      </div>
     </figure>
   );
 }

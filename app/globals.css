@@ -23,8 +23,8 @@ html {
 
 body {
   font-family: var(--font-sans);
-  color: var(--color-tinta);
-  background: #ffffff;
+  color: var(--color-nevoa);
+  background: var(--color-noite);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -34,7 +34,7 @@ body {
   border-radius: 6px;
 }
 
-/* Única animação automática da página: a conversa do hero aparecendo em sequência. */
+/* Conversa do hero aparecendo em sequência. */
 @keyframes surgir {
   from {
     opacity: 0;
@@ -77,4 +77,72 @@ body {
     width: var(--nota);
     animation: none;
   }
+}
+
+/* ---------- Efeitos do visual novo ---------- */
+
+/* Grade sutil com brilhos violeta e azul (fundo do topo) */
+.grade-fundo {
+  background-image:
+    radial-gradient(ellipse 45% 45% at 78% 28%, rgb(139 44 245 / 0.28), transparent 70%),
+    radial-gradient(ellipse 35% 35% at 95% 60%, rgb(47 140 255 / 0.18), transparent 70%),
+    linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+}
+
+/* Vidro fosco */
+.vidro {
+  background: rgb(255 255 255 / 0.045);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+/* Cartões que sobem com brilho violeta */
+.cartao {
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+.cartao:hover {
+  border-color: var(--color-violeta);
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px -24px rgb(139 44 245 / 0.55);
+}
+
+/* Botões com brilho ao passar o mouse */
+.botao-luz {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.botao-luz:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 34px -8px rgb(110 60 255 / 0.75);
+}
+
+@keyframes pulsar {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(60 196 255 / 0.55); }
+  50% { box-shadow: 0 0 0 10px rgb(60 196 255 / 0); }
+}
+@keyframes fluir {
+  0% { left: 0; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { left: 100%; opacity: 0; }
+}
+@keyframes girar {
+  to { transform: rotate(360deg); }
+}
+@keyframes subir {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+
+.pulsar { animation: pulsar 2.2s infinite; }
+.fluir { animation: fluir 4s linear infinite; }
+.girar { animation: girar 40s linear infinite; }
+.subir { opacity: 0; animation: subir 0.8s ease forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pulsar, .fluir, .girar { animation: none; }
+  .fluir { display: none; }
+  .subir { opacity: 1; animation: none; }
+  .cartao:hover, .botao-luz:hover { transform: none; }
 }
