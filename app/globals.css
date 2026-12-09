@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noite: #0d1230;
+  --color-marinho: #161d45;
+  --color-marinho-claro: #232b5e;
+  --color-violeta: #7c5cff;
+  --color-violeta-escuro: #5b3fe0;
+  --color-lilas: #cdbfff;
+  --color-nevoa: #f1f0fa;
+  --color-tinta: #1a1d33;
+  --color-whats: #25d366;
+
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-tinta);
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-lilas);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Única animação automática da página: a conversa do hero aparecendo em sequência. */
+@keyframes surgir {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes preencher {
+  from {
+    width: 0%;
+  }
+  to {
+    width: var(--nota);
+  }
+}
+
+.surgir {
+  opacity: 0;
+  animation: surgir 0.45s ease-out forwards;
+}
+
+.preencher {
+  width: 0%;
+  animation: preencher 1.1s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .surgir {
+    opacity: 1;
+    animation: none;
+  }
+  .preencher {
+    width: var(--nota);
+    animation: none;
+  }
+}
