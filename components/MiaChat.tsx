@@ -181,14 +181,14 @@ export default function MiaChat() {
         type="button"
         onClick={() => setAberto((a) => !a)}
         aria-expanded={aberto}
-        aria-label={aberto ? "Fechar conversa" : "Falar com a MIA"}
+        aria-label={aberto ? "Fechar conversa" : "Converse aqui com a MIA"}
         className="botao-luz flex items-center gap-3 rounded-full bg-gradient-to-r from-violeta to-azul p-2 text-white shadow-[0_16px_40px_-10px_rgba(110,60,255,0.7)] sm:pr-5"
       >
         <span className="pulsar grid h-10 w-10 place-items-center rounded-full bg-noite font-display text-xs font-extrabold text-white">
           MIA
         </span>
         <span className="hidden text-sm font-semibold sm:inline">
-          {aberto ? "Fechar conversa" : "Falar com a MIA"}
+          {aberto ? "Fechar conversa" : "Converse aqui"}
         </span>
       </button>
     </div>
